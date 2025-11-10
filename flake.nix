@@ -10,11 +10,11 @@
     in {
       packages.${system}.default = pkgs.stdenv.mkDerivation (finalAttrs: {
 	name = "tari-suite";
-	version = "5.0.0-rc.0";
+	version = "5.1.0";
 
 	src = pkgs.fetchzip {
-	  url = "https://github.com/tari-project/tari/releases/download/v5.0.0-rc.0/tari_suite-5.0.0-rc.0-mainnet-1ac62e1-linux-x86_64.zip";
-	  hash = "sha256-IlvnnBO3KD8cAEbQVB0HVsrR3BbVvWrfdVuKYb0sPO8=";
+	  url = "https://github.com/tari-project/tari/releases/download/v5.1.0/tari_suite-5.1.0-mainnet-633e5ae-linux-x86_64.zip";
+	  hash = "sha256-v8hbZQ1qYaN64TzsTFtpGsGWQGRjdTEuhZ4EM/aVPaY=";
 	  stripRoot = false;
 	};
 
